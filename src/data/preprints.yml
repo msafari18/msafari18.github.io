@@ -1,15 +1,47 @@
 - authors:
     - name: "M. Safari"
       highlight: true
-    - name: "P. M. Arias"
+    - name: "P. Millán Arias"
       highlight: false
-    - name: "et al."
+    - name: "S. C. Lowe"
+      highlight: false
+    - name: "L. Kari"
+      highlight: false
+    - name: "A. X. Chang"
+      highlight: false
+    - name: "G. W. Taylor"
+      highlight: false
+  title: "BarcodeMAE+: Rethinking Masked Pretraining and Global Representations for DNA Barcode Foundation Models"
+  topics:
+    - "DNA Foundation Models"
+    - "Representation Learning"
+  year: 2026
+  venue: "GigaScience"
+  status: "Under revision"
+  links:
+    - type: "paper"
+      url: "https://arxiv.org/abs/2609.35877"
+      label: "Preprint"
+
+- authors:
+    - name: "M. Safari"
+      highlight: true
+    - name: "P. Millán Arias"
+      highlight: false
+    - name: "S. C. Lowe"
+      highlight: false
+    - name: "L. Kari"
+      highlight: false
+    - name: "A. X. Chang"
+      highlight: false
+    - name: "G. W. Taylor"
       highlight: false
   title: "Enhancing DNA Foundation Models to Address Masking Inefficiencies"
   topics:
     - "DNA Foundation Models"
     - "Representation Learning"
   year: 2025
+  venue: "arXiv"
   abstract: "Masked language modelling (MLM) as a pretraining objective has been widely adopted in genomic sequence modelling. While pretrained models can successfully serve as encoders for various downstream tasks, the distribution shift between pretraining and inference detrimentally impacts performance, as the pretraining task is to map [MASK] tokens to predictions, yet the [MASK] is absent during downstream applications. This means the encoder does not prioritize its encodings of non-[MASK] tokens, and expends parameters and compute on work only relevant to the MLM task, despite this being irrelevant at deployment time. In this work, we propose a modified encoder-decoder architecture based on the masked autoencoder framework, designed to address this inefficiency within a BERT-based transformer. We empirically show that the resulting mismatch is particularly detrimental in genomic pipelines where models are often used for feature extraction without fine-tuning. We evaluate our approach on the BIOSCAN-5M dataset, comprising over 2 million unique DNA barcodes. We achieve substantial performance gains in both closed-world and open-world classification tasks when compared against causal models and bidirectional architectures pretrained with MLM tasks."
   links:
     - type: "paper"

@@ -4,6 +4,7 @@ import { siteConfig } from "../data/site";
 interface Author {
   name: string;
   highlight: boolean;
+  jointFirst?: boolean;
 }
 
 interface Link {
@@ -18,6 +19,8 @@ interface Props {
     title: string;
     topics?: string[];
     venue?: string;
+    status?: string;
+    authorNote?: string;
     year: number;
     abstract?: string;
     links?: Link[];
@@ -72,10 +75,12 @@ const abstractId = `abstract-${index}`;
           ) : (
             <span itemprop="author">{author.name}</span>
           )}
+          {author.jointFirst && <sup>*</sup>}
           {i < publication.authors.length - 1 && ", "}
         </>
       ))
     }
+    {publication.authorNote && <p class="text-xs">{publication.authorNote}</p>}
   </div>
 
   <!-- Title -->
@@ -83,18 +88,15 @@ const abstractId = `abstract-${index}`;
     {publication.title}
   </h3>
 
-  <!-- Venue + Year -->
-  {
-    publication.venue && (
-      <div class="mb-2 text-sm text-[var(--color-text-secondary)]">
-        <span itemprop="publisher">{publication.venue}</span>
-        {" "}
-        <span class="font-medium text-[var(--color-accent)]/70" itemprop="datePublished">
-          {publication.year}
-        </span>
-      </div>
-    )
-  }
+  <!-- Publication details -->
+  <div class="mb-2 text-sm text-[var(--color-text-secondary)]">
+    {publication.venue && <span itemprop="publisher">{publication.venue}</span>}
+    {publication.venue && " · "}
+    <span class="font-medium text-[var(--color-accent)]/70" itemprop={publication.status ? undefined : "datePublished"}>
+      {publication.year}
+    </span>
+    {publication.status && <span> · {publication.status}</span>}
+  </div>
 
   <!-- Highlights / Awards -->
   {
@@ -146,6 +148,7 @@ const abstractId = `abstract-${index}`;
       data-authors={publication.authors.map((a) => a.name).join("|")}
       data-title={publication.title}
       data-venue={publication.venue || ""}
+      data-status={publication.status || ""}
       data-year={publication.year}
       data-url={paperLink?.url || ""}
     >
@@ -307,6 +310,7 @@ const abstractId = `abstract-${index}`;
         bib += `  title = {${title}},\n`;
         if (venue) bib += `  journal = {${venue}},\n`;
         bib += `  year = {${year}},\n`;
+        if (ds.status) bib += `  note = {${ds.status}},\n`;
         if (url) bib += `  url = {${url}},\n`;
         bib += `}`;
 

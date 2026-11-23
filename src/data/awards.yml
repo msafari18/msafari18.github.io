@@ -1,8 +1,13 @@
+- name: 2nd Place, Best Oral Presentation Award
+  amount: null
+  institution: Environmental Mutagenesis and Genomics Society
+  years: "2026"
+
 - name: Exceptional Flash Talk Award
   amount: null
   institution: Canadian Bioinformatics Hub Conference
   years: "2026"
-  
+
 - name: WiCS Graduate Student Scholarship
   amount: CA$3K
   institution: University of Waterloo

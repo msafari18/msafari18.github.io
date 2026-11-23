@@ -1,10 +1,13 @@
 - authors:
-    - name: "M. Safari"
-      highlight: true
     - name: "P. Millán Arias"
+      jointFirst: true
       highlight: false
     - name: "N. Sadjadi"
+      jointFirst: true
       highlight: false
+    - name: "M. Safari"
+      jointFirst: true
+      highlight: true
     - name: "et al."
       highlight: false
   title: "BarcodeBERT: Transformers for biodiversity analyses"
@@ -13,6 +16,7 @@
     - "Representation Learning"
   year: 2026
   venue: "Bioinformatics Advances"
+  authorNote: "*Joint first authors"
   abstract: "Motivation: In the global effort to characterize biodiversity, short species-specific genomic sequences known as DNA barcodes enable fine-grained comparisons among organisms within the same kingdom of life. Although machine learning algorithms specifically designed for the analysis of DNA barcodes are becoming more popular, most existing methodologies rely on generic supervised training algorithms. Results: We introduce BarcodeBERT, a family of models tailored to biodiversity analysis and trained exclusively on data from a reference library of 1.5 M invertebrate DNA barcodes. We evaluate BarcodeBERT on taxonomic identification tasks against a spectrum of machine learning approaches, including supervised training of classical neural architectures and fine-tuning of general DNA foundation models. Our self-supervised pretraining strategies on domain-specific data outperform fine-tuned foundation models, especially in identification tasks involving lower taxa such as genera and species. Compared with BLAST, a widely used sequence-search tool, BarcodeBERT achieves comparable species-level classification accuracy while being 55× faster. Our analysis of masking and tokenization strategies also provides practical guidance for building customized DNA language models, emphasizing the importance of aligning model training strategies with dataset characteristics and domain knowledge."
   links:
     - type: "paper"
@@ -22,6 +26,30 @@
 - authors:
     - name: "M. Safari"
       highlight: true
+    - name: "L. Kari"
+      highlight: false
+  title: "Beyond phylogeny: Genome-wide DNA sequence patterns suggest DNA physical properties associated with thermal adaptation in extremophile microbes"
+  topics:
+    - "ML in genomics"
+  year: 2026
+  venue: "Biology Letters"
+  status: "Accepted"
+  links:
+    - type: "paper"
+      url: "https://doi.org/10.64898/2026.06.16.732181"
+      label: "Preprint"
+
+- authors:
+    - name: "M. Safari"
+      highlight: true
+    - name: "J. Butler"
+      highlight: false
+    - name: "G. S. Randhawa"
+      highlight: false
+    - name: "K. A. Hill"
+      highlight: false
+    - name: "L. Kari"
+      highlight: false
   title: "Life at the extremes: Maximally divergent microbes with similar genomic signatures linked to extreme environments"
   topics:
     - "ML in genomics"

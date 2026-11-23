@@ -5,6 +5,7 @@ import { siteConfig } from "../data/site";
 interface Author {
   name: string;
   highlight: boolean;
+  jointFirst?: boolean;
 }
 
 interface Link {
@@ -18,6 +19,8 @@ interface Publication {
   title: string;
   topics?: string[];
   venue?: string;
+  status?: string;
+  authorNote?: string;
   year: number;
   abstract?: string;
   links?: Link[];
