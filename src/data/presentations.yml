@@ -1,5 +1,13 @@
 posters:
   - year: 2026
+    title: "Environment-Linked k-mer Signatures in Eukaryotic Genomes: A Phylogeny-Aware Computational Framework Across Three Kingdoms"
+    authors: "Safari, M., et al."
+    event: "EMGS Conference 2026"
+    type: "Oral Presentation"
+    topics:
+      - "ML in genomics"
+
+  - year: 2026
     title: "Machine Learning Reveals an Extreme-Environment k-mer-based Watermark Imprinted Across Eukaryotic Genomes"
     authors: "Safari, M., et al."
     event: "Canadian Bioinformatics Hub Conference 2026"
